@@ -3,11 +3,12 @@ Welcome to the MASTER_CLASS Sylabus:
 [Jan 13: Welcome, Overview, Introductions]()
 
 [Jan 15: Download and set up tools needed for class](https://www.lncrna.io/cgl-level-1)
-[video]( )
 
-[Jan 17: Tour of CU Super computer]()
+[video](https://youtu.be/hDiWnZEF-Sg)
 
-[Jan 22: Welcome to Fiji by BioFrontiers IT]()
+[Jan 17: Tour of CU Super computer]
+
+[Jan 22: Welcome to Fiji by BioFrontiers IT]
 
 [Jan 24: $Bashing Code & SSH to Fiji](https://www.lncrna.io/cgl-level-2)
 
@@ -89,7 +90,7 @@ Welcome to the MASTER_CLASS Sylabus:
 
 [video]()
 
-[Mar 14: ATACseq Pipeline output files (https://github.com/boulderrinnlab/MASTER_CLASS/blob/main/lessons/08_ATACseq_pipeline/02_ATACseq_Output.Rmd)
+[Mar 14: ATACseq Pipeline output files] (https://github.com/boulderrinnlab/MASTER_CLASS/blob/main/lessons/08_ATACseq_pipeline/02_ATACseq_Output.Rmd)
 
 [video]()
 
