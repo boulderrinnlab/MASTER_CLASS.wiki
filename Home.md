@@ -92,7 +92,7 @@ Welcome to the MASTER_CLASS Sylabus:
 
 [video]()
 
-[Mar 14: ATACseq Pipeline output files] (https://github.com/boulderrinnlab/MASTER_CLASS/blob/main/lessons/08_ATACseq_pipeline/02_ATACseq_Output.Rmd)
+[Mar 14: ATACseq Pipeline output files](https://github.com/boulderrinnlab/MASTER_CLASS/blob/main/lessons/08_ATACseq_pipeline/02_ATACseq_Output.Rmd)
 
 [video]()
 
