@@ -130,7 +130,7 @@ Welcome to the MASTER_CLASS Sylabus:
 
 [video]()
 
-[Apr 11: DESEQ2 on ATACseq data](Ghttps://github.com/boulderrinnlab/MASTER_CLASS/blob/main/lessons/09_ATAC_peaks_and_genome/05_DESEQ_ATACseq.Rmd)
+[Apr 11: DESEQ2 on ATACseq data](https://github.com/boulderrinnlab/MASTER_CLASS/blob/main/lessons/09_ATAC_peaks_and_genome/05_DESEQ_ATACseq.Rmd)
 
 [video]()
 
