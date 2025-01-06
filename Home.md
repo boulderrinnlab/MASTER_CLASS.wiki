@@ -26,6 +26,8 @@ Welcome to the MASTER_CLASS Sylabus:
 
 [Feb 3: Overview of Big Data to analyze!](https://youtu.be/KeQx0PQu2aQ)
 
+[video](https://youtu.be/KeQx0PQu2aQ)
+
 [Feb 5: RNAseq Pipeline Run (I)](https://github.com/boulderrinnlab/MASTER_CLASS/blob/main/lessons/04_RNAseq_Dox/01_Mouse_dox_wt/01_NF_CORE_RNAseq_samplesheet.Rmd)
 
 [video](https://youtu.be/SxroZ8T6j4U)
