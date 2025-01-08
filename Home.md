@@ -60,7 +60,7 @@ Welcome to the MASTER_CLASS Sylabus:
 
 [video](https://youtu.be/Mdx8AMUBLQ8)
 
-[Feb 24: BIOFRONTIERS GENOMICS TALKS JSCBB A115]()
+[Feb 24: BIOFRONTIERS GENOMICS TALKS JSCBB A115](https://cu-classcapture.colorado.edu/Mediasite/Channel/246e59b48340420196df9e955822661f5f/browse/null/most-recent/null/0/null)
 
 [Feb 24: Analyze RNAseq Results (II)](https://github.com/boulderrinnlab/MASTER_CLASS/blob/main/lessons/06_Differential_expression_analyses/05_TPM_transcripts_per_million.Rmd)
 [video](https://youtu.be/1DxBpCgB7yU)
