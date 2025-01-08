@@ -60,8 +60,9 @@ Welcome to the MASTER_CLASS Sylabus:
 
 [video](https://youtu.be/Mdx8AMUBLQ8)
 
-[Feb 24: Analyze RNAseq Results (II)](https://github.com/boulderrinnlab/MASTER_CLASS/blob/main/lessons/06_Differential_expression_analyses/05_TPM_transcripts_per_million.Rmd)
+[Feb 24: BIOFRONTIERS GENOMICS TALKS JSCBB A115]()
 
+[Feb 24: Analyze RNAseq Results (II)](https://github.com/boulderrinnlab/MASTER_CLASS/blob/main/lessons/06_Differential_expression_analyses/05_TPM_transcripts_per_million.Rmd)
 [video](https://youtu.be/1DxBpCgB7yU)
 
 [Feb 26: Analyze RNAseq Results (III)](https://github.com/boulderrinnlab/MASTER_CLASS/blob/main/lessons/06_Differential_expression_analyses/06_DESEQ_results_script.Rmd)
