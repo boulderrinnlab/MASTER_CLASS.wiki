@@ -1,4 +1,4 @@
-Welcome to the MASTER_CLASS Sylabus:
+Welcome to the Computational Lab Syllabus:
 
 [Jan 13: Welcome, Overview, Introductions]()
 
