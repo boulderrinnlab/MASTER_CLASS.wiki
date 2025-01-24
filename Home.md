@@ -111,7 +111,7 @@ Welcome to the Computational Lab Syllabus:
 
 [Mar 24-28](Spring Break)
 
-[Mar 31: Granges II](https://github.com/boulderrinnlab/MASTER_CLASS/blob/main/lessons/08_ATACseq_pipeline/06_R_genome_GRanges_II.Rmd)
+[Mar 31 *** VIRTUAL ****: Granges II](https://github.com/boulderrinnlab/MASTER_CLASS/blob/main/lessons/08_ATACseq_pipeline/06_R_genome_GRanges_II.Rmd)
 
 [video]()
 
@@ -135,11 +135,11 @@ Welcome to the Computational Lab Syllabus:
 
 [video]()
 
-[Apr 14: Knitting it all together](https://github.com/boulderrinnlab/MASTER_CLASS/blob/main/lessons/09_ATAC_peaks_and_genome/06_knitting_R_ATAC_analyses.Rmd)
+[Apr 14: **** Virtual **** Knitting it all together](https://github.com/boulderrinnlab/MASTER_CLASS/blob/main/lessons/09_ATAC_peaks_and_genome/06_knitting_R_ATAC_analyses.Rmd)
 
 [video]()
 
-[Apr 16](Group choose your own adventure analyses)
+[Apr 16 **** Virtual ******](Group choose your own adventure analyses)
 
 [Apr 18](Group choose your own adventure analyses)
 
