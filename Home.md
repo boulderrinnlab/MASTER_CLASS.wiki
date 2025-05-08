@@ -1,6 +1,6 @@
 Welcome to the Computational Lab Syllabus:
 
-[Jan 13: Welcome, Overview, Introductions](https://www.dropbox.com/s/obxng075ym8sz1j/2025_class_intro.key?dl=0)
+[Jan 13: Welcome, Overview, Introductions](https://www.dropbox.com/scl/fi/rwuelbbcehippfn5xli5p/2025_class_intro.pdf?rlkey=h7rmj92mj4pb6cd9q67cp2njc&dl=0)
 
 [Jan 15: Download and set up tools needed for class](https://www.lncrna.io/cgl-level-1)
 
